@@ -6,9 +6,9 @@
 
 ---
 
-- ### [사용기술 & 도구](https://github.com/seulee0862/project02-server/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- ### [사용기술 & 도구](https://github.com/seulee0862/project02-server/wiki/%EA%B8%B0%EC%88%A0-&-%EB%8F%84%EA%B5%AC)
 - ### [아키텍처](https://github.com/seulee0862/project02-server/wiki/Infra-architecture)
-- ### [브랜치 전략](https://github.com/seulee0862/project02-server/wiki/%EA%B8%B0%EC%88%A0-&-%EB%8F%84%EA%B5%AC)
+- ### [브랜치 전략](https://github.com/seulee0862/project02-server/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 ---
 ## ✅ 단계별 기능 구현
