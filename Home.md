@@ -9,3 +9,14 @@
 - [사용기술 & 도구](https://github.com/seulee0862/project02-server/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [아키텍처](https://github.com/seulee0862/project02-server/wiki/Infra-architecture)
 - [브랜치 전략](https://github.com/seulee0862/project02-server/wiki/%EA%B8%B0%EC%88%A0-&-%EB%8F%84%EA%B5%AC)
+
+---
+## ✅ 단계별 기능 구현
+
+- ### 1차 단계 (완료) : 일기예보 조회 서비스
+  - KaKaoMap, Polygon, Open Weather API를 사용한 날씨정보 조회 서비스
+    - #### [API 호출 제한 문제와 캐싱을 이용한 해결방안](https://daffy-molecule-d69.notion.site/API-2895b740caec454cb500090f68023c48?pvs=4)
+  - Project 초기 환경설정
+    - #### [설정값 노출 방지](https://daffy-molecule-d69.notion.site/API-KEY-898c2399eef048dc82e2b0b1351bbcb4?pvs=4)
+  - Monitoring 환경 구축
+    - #### [모니터링 환경 구축](https://daffy-molecule-d69.notion.site/d41f5f5571b643089888e5681afaaacf?pvs=4)
